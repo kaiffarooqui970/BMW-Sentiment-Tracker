@@ -1,6 +1,3 @@
-google-play-scraper==1.2.6
-praw==7.7.1
+streamlit
+pandas
 google-genai
-pandas==2.2.2
-streamlit==1.35.0
-python-dotenv==1.0.1

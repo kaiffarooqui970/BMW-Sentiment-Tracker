@@ -2,4 +2,6 @@ env/
 __pycache__/
 .env
 data/
-*.csv
+*.csvenv/
+.env
+__pycache__/
